@@ -13,6 +13,13 @@
 
 Deployed and actively running in a **Linux VPS production environment**, it is designed for businesses that cannot afford operational interruptions: every event entering the hub is tracked, validated, and delivered to its destination—guaranteed.
 
+## 📊 Dedicated Analytics Dashboard & Redis Caching (React + TypeScript + ioredis)
+
+**EN:** B2B DLQ Hub includes a dedicated `/telemetry/analytics` dashboard built with **React 18 + TypeScript + Vite + Chart.js**, backed by an in-memory **Redis (`ioredis`)** caching layer (15s TTL per workspace) with automatic graceful fallback to MySQL if Redis is unreachable.
+- **Real-time KPIs & Charts:** Health Score %, Doughnut status breakdown (`Resolved / Failed / Queued`), Bar Chart by `source`, and 14-day failure trend line chart.
+- **Operational Controls:** Live `Redis HIT / MySQL MISS` latency badge, one-click Redis cache flush, Live Auto-Refresh (10s), Bulk Replay for failed events, and `Copy cURL` for rapid debugging.
+
+
 ## The Problem Solved
 
 In day-to-day operations across e-commerce platforms, ERPs, CRMs, booking engines, and invoicing software, fragile point-to-point integrations create severe bottlenecks:
@@ -75,6 +82,12 @@ The platform runs on a battle-tested, high-availability backend stack:
 ## Panoramica del Prodotto
 
 **B2B DLQ Hub** è una piattaforma middleware progettata per agenzie web, studi professionali e PMI che utilizzano più software gestionali non comunicanti tra loro. Il sistema funge da hub centralizzato per il trasferimento affidabile dei dati operativi — ordini, richieste clienti, contatti, notifiche — tra applicazioni diverse, garantendo che **nessuna informazione venga mai persa**, anche quando uno dei sistemi coinvolti è temporaneamente non raggiungibile.
+
+## 📊 Dashboard di analisi dedicata e caching Redis (React + TypeScript + ioredis)
+
+**IT:** B2B DLQ Hub integra una dashboard analitica dedicata su `/telemetry/analytics` realizzata in **React 18 + TypeScript + Vite + Chart.js**, supportata da un layer di caching in-memory **Redis (`ioredis`)** con TTL 15s per workspace e fallback automatico su MySQL in caso di indisponibilità.
+- **KPI e Grafici Real-Time:** Health Score %, grafico a ciambella stati (`Resolved / Failed / Queued`), grafico a barre per `source` e trend giornaliero degli ultimi 14 giorni.
+- **Controlli Operativi:** Badge live di latenza `Redis HIT / MySQL MISS`, svuotamento cache Redis con un clic, Live Auto-Refresh (10s), Bulk Replay sequenziale degli eventi falliti e pulsante `Copia cURL`.
 
 Attivo in **produzione su infrastruttura Linux VPS**, il prodotto è pensato per realtà che non dispongono di un reparto IT interno ma che, allo stesso tempo, non possono permettersi interruzioni operative: ogni dato che entra nel sistema arriva a destinazione, sempre.
 
