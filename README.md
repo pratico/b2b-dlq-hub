@@ -31,6 +31,10 @@ In day-to-day operations across e-commerce platforms, ERPs, CRMs, booking engine
 
 **B2B DLQ Hub** eliminates these failures permanently: transactions that fail on the first attempt are never discarded. Instead, they are safely persisted in a **Dead-Letter Queue (DLQ)** and automatically replayed once the target system recovers—zero data loss, zero manual intervention.
 
+<img width="1048" height="835" alt="image" src="https://github.com/user-attachments/assets/d41f0e9b-8ff0-433b-8225-28d53f181d68" />
+<img width="1063" height="833" alt="image" src="https://github.com/user-attachments/assets/dccb4644-c6a6-4bcc-ab10-000c9b5b8d0b" />
+**Dashboard overview (interface localized in Italian for the domestic market).**
+
 ## Operator Workflow
 
 The operational lifecycle is engineered for complete transparency and unattended reliability:
@@ -101,6 +105,9 @@ Nella gestione quotidiana di un'azienda che si affida a più strumenti digitali 
 - **Perdita di dati critici:** un ordine o una richiesta cliente che non arriva a destinazione significa fatturato perso e insoddisfazione.
 
 **B2B DLQ Hub** elimina definitivamente questi problemi: le operazioni che non riescono al primo tentativo non vengono scartate, ma messe in attesa in modo sicuro e completate automaticamente appena il sistema di destinazione torna disponibile. Zero perdite, zero interventi manuali.
+
+<img width="1048" height="835" alt="image" src="https://github.com/user-attachments/assets/d41f0e9b-8ff0-433b-8225-28d53f181d68" />
+<img width="1063" height="833" alt="image" src="https://github.com/user-attachments/assets/dccb4644-c6a6-4bcc-ab10-000c9b5b8d0b" />
 
 ## Come Funziona (Flusso Operativo Utente)
 
